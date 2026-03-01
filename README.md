@@ -18,7 +18,7 @@ JavaScript
 
 ## Live Demo
 
-
+https://gagan191104.github.io/Assessment-3-Smart-Student-Utility-Web-App/
 
 # Author
 
